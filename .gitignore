@@ -1,0 +1,18 @@
+# Local credentials and configuration
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+
+# Backend build output
+backend/target/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

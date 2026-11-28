@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Find campus placements and internships, compare your skills, and track applications.">
+    <meta name="theme-color" content="#17112c">
+    <title>Overview | PlaceMate</title>
+    <link rel="icon" type="image/png" sizes="128x128" href="/assets/favicon.png">
+    <script>
+      try {
+        if (localStorage.getItem("placemate-theme") === "light") {
+          document.documentElement.dataset.theme = "light";
+          document.querySelector('meta[name="theme-color"]').content = "#f7f7fb";
+        }
+      } catch {
+        // Keep the default theme when browser storage is unavailable.
+      }
+    </script>
+  </head>
+  <body>
+    <noscript><p>Enable JavaScript to open PlaceMate.</p></noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
